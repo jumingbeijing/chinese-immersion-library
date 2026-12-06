@@ -316,5 +316,36 @@
       "web"
     ],
     "login": "none"
+  },
+  {
+    "id": "hsk-training",
+    "name": "HSK Training",
+    "url": "https://hsk.training/",
+    "description": "Free HSK 3.0 level test with no account and exam-style practice by part for HSK 1–6 (speaking for 3–6), plus open word lists per level, a dictionary with audio and stroke order, a grammar reference and graded readers.",
+    "category": "exam",
+    "type": "website",
+    "tags": [
+      "hsk",
+      "hsk-3",
+      "level-test",
+      "dictionary"
+    ],
+    "level": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "dialect": "mandarin",
+    "language": "zh+en",
+    "pricing": "freemium",
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "login": "partial"
   }
 ]

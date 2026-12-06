@@ -8,8 +8,8 @@
   "web_icon": "badge-check",
   "description": "Official exam sites, mock tests and level lists."
  },
- "data_version": "036eee7df848",
- "count": 11,
+ "data_version": "48700dacb2fb",
+ "count": 12,
  "resources": [
   {
    "id": "allset-learning-hsk-grammar",
@@ -207,6 +207,38 @@
    "dialect": "mandarin",
    "platforms": [
     "web"
+   ],
+   "login": "partial",
+   "recommended": false
+  },
+  {
+   "id": "hsk-training",
+   "name": "HSK Training",
+   "url": "https://hsk.training/",
+   "description": "Free HSK 3.0 level test with no account and exam-style practice by part for HSK 1–6 (speaking for 3–6), plus open word lists per level, a dictionary with audio and stroke order, a grammar reference and graded readers.",
+   "category": "exam",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "freemium",
+   "tags": [
+    "dictionary",
+    "hsk",
+    "hsk-3",
+    "level-test"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
    ],
    "login": "partial",
    "recommended": false

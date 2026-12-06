@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "036eee7df848",
- "count": 770,
+ "data_version": "48700dacb2fb",
+ "count": 771,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -83,7 +83,7 @@
    "icon": "checkmark.seal.fill",
    "web_icon": "badge-check",
    "description": "Official exam sites, mock tests and level lists.",
-   "count": 11,
+   "count": 12,
    "path": "categories/exam.json"
   },
   {
@@ -575,6 +575,7 @@
    "learning-tips",
    "lectures",
    "lets-play",
+   "level-test",
    "library",
    "lifestyle",
    "linguistics",
